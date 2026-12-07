@@ -1,38 +1,29 @@
-# Client-Portfolio-Web-Project_01
+# Lahore Graphic Solutions Website
 
-Responsive promotional website for **Lahore Graphic Solutions**, showcasing graphic-design services, client brands, and portfolio work. The frontend is built with HTML, CSS, JavaScript, Bootstrap, and jQuery.
+A responsive promotional website for Lahore Graphic Solutions. It presents the company's design services, clients, and portfolio work using HTML, CSS, JavaScript, Bootstrap, and jQuery.
 
-**Live demo:** [Lahore Graphic Solutions](https://m-zaid-777.github.io/Client-Portfolio-Web-Project_01/)
+**Live site:** [Open Lahore Graphic Solutions](https://m-zaid-777.github.io/Client-Portfolio-Web-Project_01/)
 
-## Features
+## What it includes
 
-- Present services, client logos, and design work in a single-page layout.
-- Navigate between Home, Services, Clients, Features, Portfolio, and Contact sections.
-- Use animated sections and rotating showcase content.
+- Sections for services, clients, features, portfolio work, and contact information.
+- A responsive layout with animated content and a rotating showcase.
 
-## Project structure
+## Project files
 
-- `index.html` — site entry point.
-- `assets/` — application styles, scripts, and frontend libraries.
-- `clients-data/` — client logo and carousel assets.
-- `images/` — branding, slides, and decorative artwork.
+- `index.html` is the homepage.
+- `assets/` contains styles, scripts, and frontend libraries.
+- `clients-data/` contains client logos and carousel assets.
+- `images/` contains branding and decorative artwork.
 
-## Technology
+## Run it locally
 
-HTML, CSS, and JavaScript.
+From the repository folder, start a static web server with `python -m http.server 8000`, then open `http://localhost:8000`. Keep the asset folders beside `index.html` so the page can load its images and scripts.
 
-## Local setup
+## Hosting
 
-Serve the repository root with a static web server, for example `python -m http.server 8000`, then open `http://localhost:8000`. Keep the asset directories alongside `index.html`.
-
-## Deployment
-
-Use GitHub Pages with the `main` branch and repository root. The site requires no backend. Any contact or submission feature needs its own service.
-
-## Repository contents
-
-Source files and supplied assets are retained. Generated build output and Python caches are excluded. Keep private credentials in local environment configuration.
+The site is deployed with GitHub Pages from the `main` branch and repository root. It does not include a backend. Any contact form that needs to send submissions requires a separate service.
 
 ## License
 
-No project license was supplied. Review ownership and third-party asset licenses before redistribution.
+No license file was included with the project. Confirm ownership and asset permissions before redistributing it.
