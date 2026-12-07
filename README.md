@@ -1,6 +1,21 @@
 # Client-Portfolio-Web-Project_01
 
-Static client portfolio website.
+Responsive promotional website for **Lahore Graphic Solutions**, showcasing graphic-design services, client brands, and portfolio work. The frontend is built with HTML, CSS, JavaScript, Bootstrap, and jQuery.
+
+**Live demo:** [Lahore Graphic Solutions](https://m-zaid-777.github.io/Client-Portfolio-Web-Project_01/)
+
+## Features
+
+- Present services, client logos, and design work in a single-page layout.
+- Navigate between Home, Services, Clients, Features, Portfolio, and Contact sections.
+- Use animated sections and rotating showcase content.
+
+## Project structure
+
+- `index.html` — site entry point.
+- `assets/` — application styles, scripts, and frontend libraries.
+- `clients-data/` — client logo and carousel assets.
+- `images/` — branding, slides, and decorative artwork.
 
 ## Technology
 
